@@ -1,5 +1,5 @@
 const missing = function (params) {
-    let arr = [1,2,3,5,6,8,9,10,23];
+    let arr = [2,3,5,6,8,9,10,23, 1];
     let res = [];
     let max  = Math.max(...arr);
     for (let i = 1; i < max; i++) {
