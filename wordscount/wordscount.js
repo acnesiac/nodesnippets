@@ -9,8 +9,18 @@ var counts = function (){
             ++hash[key];
         }
     } );
-    console.log(hash);
+        
+    let mx = 0;
+    for (var key in hash){
+        console.log(key + " : " + hash[key]);
+        if (hash[key] > mx)     {
+            mx = hash[key];
+        }
+    }
+    console.log("Max value is : " + mx);
+
 }
 counts();
+
 
 module.exports = counts;

@@ -7,7 +7,9 @@
 //   reverse('Greetings!') === '!sgniteerG'
 
 function reverse(str) {
-    return str.split("").reverse().join("");
+    return str.split("").reverse();
 }
 
 module.exports = reverse;
+
+console.log(reverse("hello world"));
